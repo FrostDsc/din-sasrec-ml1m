@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+venv/
+.env
+
+# Data & Checkpoints (generated files)
+processed/
+checkpoints/
+*.pkl
+
+# IDE
+.vscode/
+.idea/
+*.swp
